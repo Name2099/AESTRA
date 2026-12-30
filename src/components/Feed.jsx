@@ -2,7 +2,7 @@
 import { useEffect, useState } from "react";
 import { Link } from "react-router-dom";
 
-const API = "http://localhost:5000";
+import { API_URL as API } from "../api";
 
 // SUPPORT LOCAL AND CLOUDINARY MEDIA
 function getImageUrl(imageUrl) {

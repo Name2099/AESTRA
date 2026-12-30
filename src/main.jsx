@@ -6,8 +6,6 @@ import App from './App.jsx';
 
 const googleClientId = import.meta.env.VITE_GOOGLE_CLIENT_ID;
 
-// Temporary debugging
-console.log("Google Client ID:", googleClientId);
 
 createRoot(document.getElementById('root')).render(
   <StrictMode>
